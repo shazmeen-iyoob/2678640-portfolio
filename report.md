@@ -1,0 +1,1 @@
+Thus far I have learnt how to make a repository file in github. I then proceeded to clone it to the local host using git clone. I also learnt how to make files on in the repository.
